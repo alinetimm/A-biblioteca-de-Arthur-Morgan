@@ -108,5 +108,3 @@ Papel	Usuário	Senha
 Administrador	admin	123
 Assinante	assinante	123
 Usuário Comum	comum	123
-
-Exportar para as Planilhas
