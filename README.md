@@ -10,40 +10,40 @@
 
 ---
 
-## 🎯 Objetivo Principal: Uma Ferramenta de Ensino
+##  Objetivo Principal: Uma Ferramenta de Ensino
 
 Bem-vindo, forasteiro! "A Biblioteca de Arthur Morgan" é mais do que uma simples aplicação web; ela foi construída como uma ferramenta prática e didática para demonstrar e ensinar os conceitos de **Autenticação e Autorização Baseada em Papéis (Role-Based Access Control - RBAC)**.
 
 O objetivo é mostrar, de forma clara e funcional, como diferentes tipos de usuários podem ter acesso a diferentes funcionalidades e dados dentro da mesma aplicação, utilizando um fluxo de autenticação moderno com **JSON Web Tokens (JWT)**.
 
-## 🤠 Sobre o Projeto
+##  Sobre o Projeto
 
 Inspirado no universo de Red Dead Redemption 2, o projeto é uma biblioteca virtual onde usuários podem interagir com uma coleção de livros (PDFs). No entanto, o que cada usuário pode fazer é estritamente controlado pelo seu "papel" dentro do nosso acampamento digital.
 
 ### Funcionalidades por Papel
 
-#### 👑 Administrador (`admin`)
+####  Administrador (`admin`)
 O "Xerife" do sistema. Tem controle total sobre a biblioteca.
-- ✅ Pode visualizar todos os livros.
-- ✅ Pode baixar qualquer livro (PDF).
-- ✅ Pode adicionar novos livros à coleção através de um formulário de upload.
-- ✅ Pode excluir livros existentes.
+-  Pode visualizar todos os livros.
+-  Pode baixar qualquer livro (PDF).
+-  Pode adicionar novos livros à coleção através de um formulário de upload.
+-  Pode excluir livros existentes.
 
-#### 🤠 Membro do Bando (`subscriber`)
+####  Membro do Bando (`subscriber`)
 Um usuário de confiança com acesso privilegiado ao conteúdo.
-- ✅ Pode visualizar todos os livros.
-- ✅ Pode baixar qualquer livro (PDF).
-- ❌ **Não pode** adicionar ou excluir livros.
+-  Pode visualizar todos os livros.
+-  Pode baixar qualquer livro (PDF).
+-  **Não pode** adicionar ou excluir livros.
 
-#### 🚶 Viajante Curioso (`common`)
+####  Viajante Curioso (`common`)
 Um visitante com permissões limitadas.
-- ✅ Pode visualizar todos os livros (dentro da plataforma).
-- ❌ **Não pode** baixar os PDFs.
-- ❌ **Não pode** adicionar ou excluir livros.
+-  Pode visualizar todos os livros (dentro da plataforma).
+-  **Não pode** baixar os PDFs.
+-  **Não pode** adicionar ou excluir livros.
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 ### Backend
 - **Node.js:** Ambiente de execução JavaScript no servidor.
@@ -64,7 +64,7 @@ Um visitante com permissões limitadas.
 
 ---
 
-## 🚀 Como Executar o Projeto
+##  Como Executar o Projeto
 
 Siga os passos abaixo para rodar a aplicação em sua máquina local.
 
@@ -101,7 +101,7 @@ npm install
 # Inicie o servidor de desenvolvimento
 npm run dev
 
-🤠 Credenciais de Acesso
+ Credenciais de Acesso
 Use os seguintes logins para testar os diferentes papéis. A senha para todos é 123.
 
 Papel	Usuário	Senha
